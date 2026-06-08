@@ -19,9 +19,9 @@ I am a third-year Information Systems and Technologies student currently pursuin
 
 ### Featured Projects
 
-* [Taskforce Django](https://github.com/sibelyazadzhieva/taskforce_django_project) - Backend web application powered by Django.
+* [Taskforce](https://github.com/sibelyazadzhieva/taskforce_django_project) - Backend web application powered by Django.
 * [Elite Estates](https://github.com/sibelyazadzhieva/elite-estates) - Real estate web application built with Django.
-* [React JS Project](https://github.com/sibelyazadzhieva/react_js_project) - Single Page Application built with React.
+* [Flavorite](https://github.com/sibelyazadzhieva/react_js_project) - Single Page Application built with React.
 * [Toto Analyzer](https://github.com/sibelyazadzhieva/toto_analyzer) - C# and .NET application for data and statistics analysis.
 
 ---
