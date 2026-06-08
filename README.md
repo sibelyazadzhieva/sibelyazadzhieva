@@ -1,8 +1,8 @@
 # Sibel Yazadzhieva
 
-**Junior Python Developer | Software Engineering Student @ SWU "Neofit Rilski"**
+**Junior Python Developer | Information Systems and Technologies Student @ SWU "Neofit Rilski"**
 
-I am a third-year Computer and Software Engineering student and currently pursuing the Python Full-Stack Developer path at SoftUni. I also have hands-on experience developing projects with C# and .NET. I enjoy building web applications, solving algorithmic problems, and continuously learning new technologies.
+I am a third-year Information Systems and Technologies student and currently pursuing the Python Full-Stack Developer path at SoftUni. I also have hands-on experience developing projects with C# and .NET. I enjoy building web applications, solving algorithmic problems, and continuously learning new technologies.
 
 ### Tech Stack
 
