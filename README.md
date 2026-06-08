@@ -2,7 +2,7 @@
 
 **Junior Python Developer | Information Systems and Technologies Student @ SWU "Neofit Rilski"**
 
-I am a third-year Information Systems and Technologies student and currently pursuing the Python Full-Stack Developer path at SoftUni. I also have hands-on experience developing projects with C# and .NET. I enjoy building web applications, solving algorithmic problems, and continuously learning new technologies.
+I am a third-year Information Systems and Technologies student currently pursuing the Python Full-Stack Developer path at SoftUni. I have a strong interest in web application development, algorithmic problem-solving, and constantly expanding my technical skills.
 
 ### Tech Stack
 
@@ -20,9 +20,9 @@ I am a third-year Information Systems and Technologies student and currently pur
 ### Featured Projects
 
 * [Taskforce Django](https://github.com/sibelyazadzhieva/taskforce_django_project) - Backend web application powered by Django.
+* [Elite Estates](https://github.com/sibelyazadzhieva/elite-estates) - Real estate web application built with Django.
 * [React JS Project](https://github.com/sibelyazadzhieva/react_js_project) - Single Page Application built with React.
 * [Toto Analyzer](https://github.com/sibelyazadzhieva/toto_analyzer) - C# and .NET application for data and statistics analysis.
-* [Elite Estates](https://github.com/sibelyazadzhieva/elite-estates) - Web development project.
 
 ---
 
